@@ -130,12 +130,3 @@ void hashmap_print(hashmap hashmap) {
     printf("\n");
 }
 
-int main(int argc, char **argv) {
-    hashmap test = hashmap_create(4);
-    hashmap_insert(&test, "tree", 100);
-    hashmap_print(test);
-    hashmap_remove(&test, "tree");
-    hashmap_print(test);
-    int returnedvalue = hashmap_get(test, "tree");
-    printf("%d\n", returnedvalue);
-}
